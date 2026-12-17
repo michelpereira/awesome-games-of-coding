@@ -27,7 +27,7 @@
 - [Coder One](https://www.gocoder.one) - Annual AI programming tournament featuring a multiplayer 'Bomberman'-like game, cash prizes, and a casted finale livestream. Create an AI player that can navigate a 2D grid world collecting power-ups and placing explosives with the goal of taking your opponent down. Submit your AI in the form of a Docker image using one of our Python or TypeScript starter kits (community-contributed starter kits are also available in Go, C++, and Rust).
 - [CodeCityApp](https://codecityapp.com) - Build a city by completing coding quests gated by passing tests, with a built-in AI mentor for contextual help.
 - [Tank Royale](https://github.com/robocode-dev/tank-royale) - Battle royale game built on Robocode where you program tanks in Java, Kotlin, C#, or Python to fight against other players' bots until only one remains.
-- [Maatha Khulo](https://maathakhulo.com) - Browser game where you repair a station by writing code in Python, SQL, Rust or MATLAB-compatible Octave, or by wiring logic gates. Tests check each task and every room ends in a boss fight. The first room of 14 courses is free with no account, and the rest is paid.
+- [Maatha Khulo](https://maathakhulo.com) - Browser game where you repair a station by writing code in Python, SQL, Rust or MATLAB-compatible Octave, or by wiring logic gates. Tests check each task and every room ends in a boss fight. The logic gates course is free to the end and 13 more have a free first room, all with no account. The rest is paid.
 
 ## Python
 
