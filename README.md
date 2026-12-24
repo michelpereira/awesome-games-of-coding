@@ -88,6 +88,7 @@
 - [YouBrokeProd](https://youbrokeprod.com) - Debug production incidents through an interactive terminal simulation covering disk full, DNS failures, Kubernetes crash loops, and more.
 - [DevOps Daily Games](https://devops-daily.com/games) - Free browser simulators and terminal games for DevOps: run commands in Linux, Docker, Kubernetes, Terraform and SQL terminals, and work through load balancing, rate limiting, DNS and scaling scenarios.
 - [V5 Games](https://v5games.com) - Browser-based AI text adventure games and word games, including AI-generated interactive fiction playable directly in the browser.
+- [Flexbox Froggy](https://flexboxfroggy.com/) - A game for learning CSS flexbox by guiding frogs to their lilypads.
 
 
 
