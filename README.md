@@ -50,6 +50,7 @@
 - [hackmud](https://hackmud.com/) - Retro cyberpunk RPG where you play a digital persona in a chaotic, unpredictable, and often goofy abandoned internet.
 - [Code4win](https://code4win.com/) - Browser-based programming game platform where you write code, solve simulation puzzles, optimize your solutions, and compete for the top spot on the leaderboard.
 - [claude-ball](https://claude-ball.fly.dev) - You coach a 2D soccer team, but the tactics are your job, not the typing: you describe how the team should play in plain English and your AI coding agent writes the bot's brain in TypeScript (a CLAUDE.md keeps the agent to coding, never strategy). Matches are deterministic, and you submit your bot to a live ladder against built-in bots and everyone else's. Open source.
+- [battle.training](https://battle.training) - Tank-battle arena where you write a JavaScript controller that drafts a squad of vehicles and commands it against other bots on seed-generated terrain, with a local test harness and a public ladder.
 
 ## C Sharp
 
