@@ -91,6 +91,7 @@
 
 
 
+- [Lightbot](https://lightbot.com/) - Puzzle game that teaches programming logic by guiding a robot to light up tiles.
 ## Contribute
 
 Contributions welcome! Read the [contribution guidelines](contributing.md) first.
